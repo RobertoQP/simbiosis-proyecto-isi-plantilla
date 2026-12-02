@@ -1,145 +1,71 @@
-# Plantilla del modelo de casos de uso de Proyecto Simbiosis
+# Modelo de dominio de Proyecto Simbiosis
 
 | Versión | Fecha | Estado |
 | --- | --- | --- |
-| 1.6 | 10/10/2026 | Plantilla |
+| 1.1 | 24/11/2026 | Plantilla |
 
-Esta es la plantilla base reutilizable. Conserva sus instrucciones y campos pendientes. Para iniciar el modelo, copia su contenido en [modelo-casos-de-uso.md](modelo-casos-de-uso.md). Si el modelo ya contiene resultados, continúa sobre él sin sustituirlos por la plantilla.
+Al crear el modelo a partir de esta plantilla, actualiza esta tabla con la versión, la fecha y el estado del documento de trabajo.
 
-**Iteración de referencia:** [Indica la última iteración incorporada al modelo.]
+## 1 Propósito y alcance
 
-Este documento recoge el modelo de casos de uso del proyecto. Se completa a medida que se incorporan funciones. Los diagramas muestran distintas vistas del mismo modelo.
+Indica las áreas ya representadas, las partes todavía pendientes y los límites del análisis. Conserva este documento y amplíalo conforme avance el modelo.
 
-Sustituye las indicaciones entre corchetes por tu contenido. Añade filas cuando las necesites. Si un apartado aún no se ha trabajado, indica que está pendiente. No inventes respuestas para completar la plantilla.
+## 2 Fuentes y convenciones
 
-**Trabajo en E1.** El producto principal es el diagrama de la primera vista. Usa las funciones del apartado 4 del [plan de E1](../planificacion/plan-iteracion-e1.md). La anotación de alcance puede ser breve. Los apartados siguientes permiten organizar el modelo y continuarlo después. No se requieren descripciones detalladas de los casos en E1 ni se establece una entrega adicional.
+Consulta el [acta de información del dominio](../captura/acta-acuerdos-informacion-dominio.md), el [Documento de Visión](../vision/vision_y_alcance.md), la [SRS y su glosario](../requisitos/srs.md) y el [catálogo](../requisitos/catalogo-requisitos.md). Distingue los acuerdos confirmados de las propuestas provisionales y de los aspectos aplazados.
 
-**Evolución del documento.** Mantén `modelo-casos-de-uso.md` al avanzar de iteración. Conserva los identificadores de los elementos que sigan siendo los mismos. Actualiza los datos iniciales cuando registres una nueva versión del modelo. Cambia el estado de «Plantilla» a «Borrador» al empezar a completarlo. Usa «Revisado» solo después de la revisión correspondiente. Git conservará los estados registrados en commits.
+Representa clases conceptuales, atributos y relaciones. Cada clase pertenece a un paquete de origen y puede aparecer en varias vistas del mismo modelo. Los nombres de archivo no llevan versiones; Git conserva los estados registrados.
 
-## 1 Alcance del modelo
+## 3 Vistas del modelo de dominio
 
-Explica qué funcionalidad representa el modelo en su estado actual. Indica qué funciones quedan pendientes. En E1, remite al plan para situar el alcance. No copies el catálogo completo.
+Exporta cada vista trabajada a PNG en `docs/modelos/imagenes/` y añade aquí su imagen mediante un enlace relativo. Mientras una imagen no exista, conserva únicamente el texto de pendiente; no añadas enlaces rotos.
 
-[Explica el alcance actual y sus límites.]
+### 3.1 Gestión de usuarios
 
-En iteraciones posteriores, actualiza el alcance acumulado. Distingue las funciones nuevas de las que ya estaban representadas. Una vista puede cubrir solo una parte de un UR o de un módulo.
+Pendiente. Imagen prevista: `clases-dominio-gestion-usuarios.png`. Fuente principal: acta §2 y acuerdos del apartado 9.
 
-## 2 Actores
+### 3.2 Gestión de recetas
 
-Registra los roles externos que participan en las funciones representadas. Un actor puede ser una persona o un sistema externo. Describe cada rol con una frase breve. No confundas estos roles con las personas del equipo de desarrollo.
+Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente principal: acta §3 y acuerdos del apartado 9.
 
-| Nombre del actor | Rol que representa |
-| --- | --- |
-| [Nombre] | [Describe el rol externo.] |
+### 3.3 Foro
 
-Mantén los mismos nombres en las tablas, los diagramas y las descripciones.
+Pendiente. Imagen prevista: `clases-dominio-foro.png`. Fuente principal: acta §4 y acuerdos del apartado 9.
 
-[Si existen generalizaciones, identifica el actor general y los actores especializados. Explica qué relación existe entre ellos. Puedes hacer referencia a un diagrama adicional de actores si facilita la lectura. Si no utilizas generalizaciones, indícalo.]
+### 3.4 Gestión de datos de salud
 
-## 3 Casos de uso
+Pendiente. Imagen prevista: `clases-dominio-gestion-datos-salud.png`. Fuente principal: acta §5 y acuerdos del apartado 9.
 
-Registra los casos que aparecen en el modelo. Asigna a cada caso un identificador estable. Escribe el nombre con un verbo y un objeto. Resume el objetivo sin describir todos sus pasos.
+### 3.5 Gestión de publicaciones de salud
 
-| Identificador | Nombre | Objetivo | Participantes |
-| --- | --- | --- | --- |
-| [UC-…] | [Nombre] | [Explica el objetivo.] | [Indica los actores que participan.] |
+Pendiente. Imagen prevista: `clases-dominio-gestion-publicaciones-salud.png`. Fuente principal: acta §6 y acuerdos del apartado 9.
 
-[Indica los actores que participan. Si procede, distingue el actor principal, que busca alcanzar el objetivo del caso de uso y normalmente inicia la interacción, de los actores de apoyo, que proporcionan servicios o información al sistema.]
+### 3.6 Moderación de contenidos
 
-Esta distinción se establece para cada caso de uso. Un mismo actor puede desempeñar funciones diferentes en distintos casos. No es necesario asignar un actor principal independiente a cada caso incluido.
+Pendiente. Imagen prevista: `clases-dominio-moderacion-contenidos.png`. Fuente principal: acta §7 y acuerdos del apartado 9.
 
-Al ampliar el modelo, conserva los casos anteriores que sigan siendo válidos. Si revisas un caso, conserva su identificador cuando siga representando el mismo objetivo. No reutilices el identificador de un caso retirado para un caso diferente.
+### 3.7 Guía interactiva
 
-## 4 Diagramas del modelo
+Pendiente. Imagen prevista: `clases-dominio-guia-interactiva.png`. Fuente principal: acta §8 y acuerdos del apartado 9.
 
-Añade la primera vista en E1. En iteraciones posteriores, incorpora las vistas necesarias y revisa las anteriores cuando cambien elementos compartidos.
+### 3.8 Organización en paquetes
 
-Para cada vista, incluye un título, una frase sobre su alcance y el diagrama. Todas las vistas deben usar la misma frontera del sistema y nombres compatibles.
+Pendiente. Imagen prevista: `paquetes-dominio.png`. Paquete raíz: `Dominio`. Paquetes funcionales: `01 Usuarios`, `02 Recetas`, `03 Foro`, `04 Datos de Salud`, `05 Publicaciones de Salud`, `06 Moderación de Contenidos`, `07 Guía Interactiva`.
 
-### 4.1 Primera vista
+Incluye las clases que ayuden a explicar la organización. Por cada dependencia, indica qué clase referenciada la justifica y cuál es su paquete de origen. Conserva el carácter parcial del trabajo si todavía faltan áreas.
 
-**Título:** [Indica el título de la vista.]
+## 4 Justificación de las decisiones
 
-**Alcance:** [Explica qué funciones representa esta vista.]
+Anota solo las decisiones que necesitan explicación y su respaldo en el acta o los requisitos. No transcribas el catálogo ni describas en texto cada elemento ya visible en las figuras.
 
-[Inserta aquí el diagrama.]
+## 5 Fuentes de las vistas
 
-Si una decisión necesita aclaración, puedes añadir una nota breve junto al diagrama.
+Relaciona cada vista trabajada con el apartado del acta y las referencias que hayas utilizado. Basta una referencia breve por vista y las precisiones necesarias.
 
-**Nombre y ubicación de la imagen.** Guarda las imágenes en `docs/modelos/imagenes/`. Usa este patrón:
+## 6 Cuestiones abiertas
 
-```text
-tipo-de-diagrama-ambito.png
-```
+Registra preguntas concretas y aspectos aplazados. Si utilizas una propuesta provisional del acta, conserva esa condición. No inventes reglas para completar el diagrama.
 
-El tipo indica qué diagrama contiene la imagen. El ámbito indica qué funciones o elementos representa. Usa minúsculas, sin tildes, eñes ni espacios, y separa las palabras con guiones.
+## 7 Revisión y evolución
 
-Para la primera vista de E1, utiliza este nombre común:
-
-```text
-casos-de-uso-acceso-cuentas-ayuda-e1.png
-```
-
-Inserta la imagen con este enlace relativo:
-
-```markdown
-![Casos de uso de acceso cuentas y ayuda](imagenes/casos-de-uso-acceso-cuentas-ayuda-e1.png)
-```
-
-Al revisar esta vista, conserva el nombre del archivo y actualiza la imagen. Conserva el sufijo `-e1` de esta vista. La vista de salud y recetas de E2 utilizará `casos-de-uso-salud-recetas-e2.png`. No añadas la versión, la fecha ni tu nombre al archivo. Git conservará las versiones registradas en commits.
-
-Si añades una vista diferente, utiliza otro ámbito. Si necesitas varias imágenes del mismo ámbito, añade un detalle que las distinga. La [guía de modelos](README.md) recoge los ejemplos y la convención que se ampliará para otros tipos de diagramas.
-
-Conserva también el archivo editable de la herramienta cuando esté disponible. Usa el mismo nombre base y la extensión propia de la herramienta. Al revisar una vista, actualiza su imagen y su explicación. Las versiones anteriores quedarán en los commits que incluyan esos archivos.
-
-## 5 Respaldo en los requisitos
-
-Indica los UR y FR que respaldan las decisiones del modelo. Añade los NFR que condicionen un caso o su descripción. Explica la relación cuando el identificador no baste para comprenderla.
-
-En E1 basta con un respaldo breve del diagrama. La tabla permite ampliar la trazabilidad después. No es necesario crear un caso independiente para cada FR o NFR.
-
-| Elemento del modelo | UR y FR de referencia | NFR pertinentes | Relación con los requisitos |
-| --- | --- | --- | --- |
-| [Caso, actor o relación] | [Identificadores] | [Identificadores, si procede] | [Explica qué respaldan o condicionan.] |
-
-Consulta el [catálogo canónico](../requisitos/catalogo-requisitos.md) y la [SRS](../requisitos/srs.md). Si falta una condición, indica que está pendiente de aclaración. No la presentes como un requisito confirmado.
-
-## 6 Descripciones de los casos de uso
-
-**Desarrollo posterior.** Este apartado queda pendiente en E1. Se completará cuando se trabajen las descripciones de los casos de uso. La existencia de este apartado no exige describirlos ahora.
-
-Repite el esquema siguiente para cada caso que se vaya a describir. Sustituye `UC-XX` y el nombre del encabezado por el identificador y el nombre del apartado 3; numera los apartados de forma consecutiva. El nivel de detalle dependerá del trabajo previsto para ese caso.
-
-### 6.1 Descripción detallada UC-XX — [Nombre del caso de uso]
-
-**Identificador y nombre del caso de uso:** [Indica el caso.]
-
-**Objetivo:** [Explica qué resultado pretende obtener el participante.]
-
-**Participantes:** [Indica el actor principal y los actores de apoyo, si los hay.]
-
-**Precondiciones:** [Indica qué se da por cumplido al comenzar. Las comprobaciones que realiza el sistema pertenecen al flujo.]
-
-**Inicio:** [Indica qué acción o suceso inicia el caso.]
-
-**Escenario principal de éxito:** [Describe la secuencia entre los participantes y el sistema.]
-
-**Extensiones (flujos alternativos):** [Vincula cada variación a un paso. Indica cómo continúa o termina.]
-
-**Postcondiciones:** [Indica qué queda establecido con éxito y qué se conserva o cambia si el caso termina sin éxito o se cancela. Una consulta no requiere modificar datos para alcanzar su objetivo.]
-
-**Reglas y NFR pertinentes:** [Remite a los requisitos y actas que condicionan el comportamiento.]
-
-**Preguntas abiertas:** [Registra solo las cuestiones necesarias que las fuentes no resuelvan. Si no hay preguntas para el alcance descrito, indícalo.]
-
-Describe el comportamiento que se necesita. Las decisiones sobre componentes, clases o tecnologías pertenecen al trabajo de arquitectura y diseño.
-
-## 7 Continuidad entre iteraciones
-
-En E1, indica que esta es la primera vista del modelo. A partir de la siguiente iteración, resume qué elementos se incorporan y cuáles se revisan, conservan o retiran.
-
-[Explica la situación del modelo y su continuidad.]
-
-Este apartado describe la evolución del modelo. No sustituye la evaluación de la iteración. Los resultados de arquitectura, las pruebas y las desviaciones del plan se registran en sus documentos correspondientes.
-
-El historial completo de este archivo está en Git. Para localizar el estado de cierre de una iteración, utiliza el commit identificado al cerrar esa iteración. La [guía de esta carpeta](README.md) explica el procedimiento.
+Resume el estado del modelo y las decisiones revisadas. Guarda el documento y sus imágenes en el mismo commit para poder recuperar una versión completa.
